@@ -151,6 +151,13 @@ Version 1.0.0, a small and working tool. Known limitations: PDF extraction is te
 
 [MIT](LICENSE)
 
+## More projects
+
+- [Ravel](https://github.com/Syf-Almjd/Ravel): zero-trust security gateway for LLM agents
+- [agentic-clean-coded](https://github.com/Syf-Almjd/agentic-clean-coded): template where people and AI agents ship together
+- [flutter_clean_coded](https://github.com/Syf-Almjd/flutter_clean_coded): feature-first Clean Architecture starter
+- [dart_secure](https://github.com/Syf-Almjd/dart_secure): Flutter security toolkit on pub.dev
+
 ## Author
 
 Built by **Saif Almajd**, full-stack and AI engineer. GitHub: [@Syf-Almjd](https://github.com/Syf-Almjd). Also see [MarkDownify](https://github.com/Syf-Almjd/MarkDownify).
