@@ -2,13 +2,6 @@
 
 **An MCP server that lets Claude Desktop, Claude Code and other MCP clients read local PDF, Word, Excel, PowerPoint, EPUB, HTML, ZIP and code files as compact, LLM-ready Markdown.**
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/Syf-Almjd/cli-doc2md-mcp)](https://github.com/Syf-Almjd/cli-doc2md-mcp/commits/main)
-[![Stars](https://img.shields.io/github/stars/Syf-Almjd/cli-doc2md-mcp?style=flat)](https://github.com/Syf-Almjd/cli-doc2md-mcp/stargazers)
-[![Node >=18](https://img.shields.io/badge/node-%3E%3D18-339933?logo=nodedotjs&logoColor=white)](package.json)
-[![MCP](https://img.shields.io/badge/protocol-Model%20Context%20Protocol-6e56cf)](https://modelcontextprotocol.io/)
-[![Web app](https://img.shields.io/badge/web%20app-markdownify.qzz.io-00dc82)](https://markdownify.qzz.io/)
-
 ## What it does
 
 When you ask an AI assistant about a local document, the raw file is either unreadable to it or full of layout noise. `cli-doc2md-mcp` runs on your machine over stdio and exposes one MCP tool, `parse_local_file`. The assistant passes a file path; the server extracts the content, converts it to Markdown, and applies optional "squeezing" rules (strip image markup, strip link URLs, collapse blank lines, compact table padding) before returning it.
@@ -151,12 +144,11 @@ Version 1.0.0, a small and working tool. Known limitations: PDF extraction is te
 
 [MIT](LICENSE)
 
-## More projects
+## Other things I've built
 
-- [Ravel](https://github.com/Syf-Almjd/Ravel): zero-trust security gateway for LLM agents
-- [agentic-clean-coded](https://github.com/Syf-Almjd/agentic-clean-coded): template where people and AI agents ship together
-- [flutter_clean_coded](https://github.com/Syf-Almjd/flutter_clean_coded): feature-first Clean Architecture starter
-- [dart_secure](https://github.com/Syf-Almjd/dart_secure): Flutter security toolkit on pub.dev
+- [Ravel](https://github.com/Syf-Almjd/Ravel), checks LLM prompts and answers
+- [fde-agent-kit](https://github.com/Syf-Almjd/fde-agent-kit), evals and failure rehearsal for agents
+- [webhook-relay](https://github.com/Syf-Almjd/webhook-relay), SSRF-safe webhook delivery, Spring Boot
 
 ## Author
 
